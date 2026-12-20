@@ -3,7 +3,10 @@ import os
 import tempfile
 import urllib.request
 import cv2
-import easyocr
+try:
+    import easyocr
+except ImportError:
+    easyocr = None
 import numpy as np
 
 
@@ -49,8 +52,11 @@ def audit_image(image_bytes: bytes, suffix: str):
             }
         )
 
-    reader = easyocr.Reader(["en"], gpu=False)
-    extracted_lines = reader.readtext(img_path, detail=0)
+    if easyocr is None:
+        extracted_lines = []
+    else:
+        reader = easyocr.Reader(["en"], gpu=False)
+        extracted_lines = reader.readtext(img_path, detail=0)
     os.remove(img_path)
     return extracted_lines, errors
 
