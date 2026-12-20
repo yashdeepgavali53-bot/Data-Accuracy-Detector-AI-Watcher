@@ -1,0 +1,5 @@
+[
+  {"order_id": 101, "city": "Pune", "amount": 1500, "customer": {"tier": "Gold"}},
+  {"order_id": 102, "city": "Pune", "amount": 2200, "customer": {"tier": "Silver"}},
+  {"order_id": 103, "city": "Puen", "customer": {"tier": "Gold"}}
+]

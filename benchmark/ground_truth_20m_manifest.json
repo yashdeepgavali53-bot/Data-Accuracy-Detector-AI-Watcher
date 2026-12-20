@@ -1,0 +1,13 @@
+{
+  "target_rows": 20000000,
+  "actual_rows_written": 20000000,
+  "missing_cells": 200,
+  "city_typos": 200,
+  "invalid_phones": 200,
+  "invalid_emails": 200,
+  "statistical_outliers": 200,
+  "clinical_contradictions": 200,
+  "duplicate_rows": 200,
+  "file_size_gb": 1.473,
+  "file_size_mb": 1508.5
+}

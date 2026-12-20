@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+output/
+*.db
+*.mp4
+benchmark/*.csv
+company_test_suite/*.csv

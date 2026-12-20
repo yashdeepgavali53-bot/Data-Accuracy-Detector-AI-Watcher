@@ -1,0 +1,14 @@
+streamlit
+pandas
+openpyxl
+python-docx
+pdfplumber
+pyspellchecker
+rapidfuzz 
+Pillow
+opencv-python-headless
+easyocr
+moviepy
+scikit-learn
+sqlalchemy
+pytest
